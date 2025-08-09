@@ -14,7 +14,7 @@ const App = () => {
           <TranslatorStart onStart={() => setShowTranslatorApp(true)} />
         )}
         <div className="p-4 text-center text-gray-400 text-xs">
-  © 2024 Language Text Translator
+  Daniel
 </div>
       </div>
     </div>
